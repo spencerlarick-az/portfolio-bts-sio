@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Geordy Stive TCHIKAMBOU-ANASTASE – Portfolio</title>
+  <meta name="description" content="Portfolio d'un étudiant en BTS SIO : projets, compétences et parcours.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Sora:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="#accueil"><img src="photo-logo.jpg" alt="" width="44" height="44"><span>Geordy Stive TCHIKAMBOU-ANASTASE</span></a>
+    <nav aria-label="Navigation principale">
+      <span class="pastille" aria-hidden="true"></span>
+      <a href="#accueil">Accueil</a>
+      <a href="#apropos">À propos</a>
+      <a href="#projets">Projets</a>
+      <a href="#stage">Stage</a>
+      <a href="#veille">Veille</a>
+      <a href="#competences">Compétences</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="accueil" class="hero">
+      <div class="hero-inner">
+        <div class="hero-identite">
+          <p class="hero-salut">Bonjour, je suis</p>
+          <h1><span class="prenom">Geordy Stive</span> <span class="nom">Tchikambou-Anastase</span></h1>
+          <p class="hero-role">Étudiant en BTS SIO, option SLAM</p>
+        </div>
+        <div class="hero-actions">
+          <a class="btn" href="#projets">Voir mes projets</a>
+          <a class="btn btn-ghost" href="cv.pdf" target="_blank" rel="noopener">Mon CV (PDF)</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="apropos">
+      <h2>À propos de moi </h2>
+      <div class="apropos-contenu">
+        <img class="portrait" src="photo-profil.jpg" alt="Portrait de Geordy Stive" width="320" height="320">
+        <div class="prose">
+        <p>Je suis Geordy Stive, 20 ans, étudiant en deuxième année de BTS SIO à l'ESIC. Ce qui m'a conduit à l'informatique, c'est la volonté de matérialiser mes idées de façon concrète : partir d'une intuition, la structurer, puis la voir prendre vie sous la forme d'une application qui fonctionne.</p>
+        <p>Cette démarche, je la travaille au quotidien. </p>
+        <p>Je cherche une alternance ou un Stage en développement web
+         et en conception logicielle. Disponible à tout moment pour tout type d'entretien dans les plus bref délais.</p>
+      </div>
+      </div>
+    </section>
+
+    <section id="projets">
+      <h2>Projets</h2>
+      <!-- Pour afficher une capture d'écran dans une vignette, remplace <span>Aperçu du projet</span>
+           par <img src="mon-projet.jpg" alt="Capture du projet"> -->
+      <ul class="projects avec-apercu">
+        <li>
+          <a class="apercu" href="#" aria-hidden="true" tabindex="-1"><span>Aperçu du projet</span></a>
+          <div class="projet-texte">
+            <h3>Application de gestion de tickets</h3>
+            <p>Projet de groupe : diagrammes de séquence, planning technicien, authentification et notifications. Décris ici ton rôle et le résultat.</p>
+            <p class="tags">UML, PHP, SQL</p>
+            <a href="#">Voir le projet</a>
+          </div>
+        </li>
+        <li>
+          <a class="apercu" href="#modale-larick" data-ouvrir="modale-larick" aria-hidden="true" tabindex="-1"><img src="projet-larick.jpg" alt=""></a>
+          <div class="projet-texte">
+            <h3>Larick Industries</h3>
+            <p>Plateforme web de réservation de salles événementielles et de matériel professionnel à Paris. Elle permet aux utilisateurs de découvrir des espaces (comme L'Atelier Verrière, Le Belvédère ou Le Loft Industriel), de parcourir un catalogue d'équipements (vidéo, sonorisation, mobilier, accessoires), de gérer leur compte et leur facturation, et d'organiser leurs réservations en ligne.</p>
+            <p class="tags">HTML, CSS, SQL, JavaScript</p>
+            <button class="lien-modale" type="button" data-ouvrir="modale-larick">Voir le projet</button>
+          </div>
+        </li>
+        <li>
+          <a class="apercu" href="#" aria-hidden="true" tabindex="-1"><span>Aperçu du projet</span></a>
+          <div class="projet-texte">
+            <h3>Titre de ton troisième projet</h3>
+            <p>Un projet de stage, de cours ou personnel. Ajoute un lien vers le code ou une capture d'écran.</p>
+            <p class="tags">Technologies utilisées</p>
+            <a href="#">Voir le projet</a>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="stage">
+      <h2>Stage</h2>
+      <ul class="projects">
+        <li>
+          <h3>Nom de l'entreprise, ville</h3>
+          <p>Durée et période du stage. Présente l'entreprise en une phrase, puis ta mission principale : ce qu'on t'a confié, ce que tu as réalisé, et le résultat.</p>
+          <p class="tags">Technologies et outils utilisés</p>
+          <a href="#">Voir le rapport de stage</a>
+        </li>
+      </ul>
+    </section>
+
+    <section id="veille">
+      <h2>Veille</h2>
+      <div class="prose">
+        <p>Indique ici le sujet de ta veille technologique et pourquoi tu l'as choisi, puis la façon dont tu t'informes : sources suivies, outils de suivi, fréquence.</p>
+      </div>
+      <ul class="projects">
+        <li>
+          <h3>Titre d'un article ou d'une source suivie</h3>
+          <p>Résumé en une ou deux phrases de ce que tu en retiens et de son intérêt pour ton métier.</p>
+          <p class="tags">Date, source</p>
+          <a href="#">Lire la source</a>
+        </li>
+      </ul>
+    </section>
+
+    <section id="competences">
+      <h2>Compétences</h2>
+      <div class="skills">
+        <div>
+          <h3>Développement</h3>
+          <ul>
+            <li style="--niveau: 80%"><span>HTML / CSS</span><span class="niveau">Avancé</span><span class="jauge" aria-hidden="true"></span></li>
+            <li style="--niveau: 50%"><span>JavaScript</span><span class="niveau">Intermédiaire</span><span class="jauge" aria-hidden="true"></span></li>
+            <li style="--niveau: 60%"><span>PHP</span><span class="niveau">Intermédiaire</span><span class="jauge" aria-hidden="true"></span></li>
+            <li style="--niveau: 65%"><span>SQL</span><span class="niveau">Intermédiaire</span><span class="jauge" aria-hidden="true"></span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Conception</h3>
+          <ul>
+            <li style="--niveau: 70%"><span>UML (séquence, cas d'utilisation, classes)</span><span class="niveau">Intermédiaire</span><span class="jauge" aria-hidden="true"></span></li>
+            <li style="--niveau: 65%"><span>Modélisation de bases de données</span><span class="niveau">Intermédiaire</span><span class="jauge" aria-hidden="true"></span></li>
+            <li style="--niveau: 65%"><span>Maquettage</span><span class="niveau">Intermédiaire</span><span class="jauge" aria-hidden="true"></span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Outils</h3>
+          <ul>
+            <li style="--niveau: 60%"><span>Git et GitHub</span><span class="niveau">Intermédiaire</span><span class="jauge" aria-hidden="true"></span></li>
+            <li style="--niveau: 85%"><span>VS Code</span><span class="niveau">Avancé</span><span class="jauge" aria-hidden="true"></span></li>
+            <li style="--niveau: 80%"><span>Travail en équipe</span><span class="niveau">Avancé</span><span class="jauge" aria-hidden="true"></span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="parcours">
+      <h2>Parcours</h2>
+      <ol class="timeline">
+        <li>
+          <p class="when">2025 – 2027</p>
+          <h3>BTS Services informatiques aux organisations</h3>
+          <p>ESIC. SLAM .</p>
+        </li>
+        <li>
+          <p class="when">Juin-Août 2026</p>
+          <h3>Stage ou expérience professionnelle</h3>
+          <p>Entreprise, missions, outils utilisés.</p>
+        </li>
+        <li>
+          <p class="when">2023</p>
+          <h3>Baccalauréat</h3>
+          <p>S , GSSAM.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p>Une opportunité, une question, un projet ? Écrivez-moi, je réponds rapidement.</p>
+      <a class="btn" href="mailto:anastasestive@gmail.com">anastasestive@gmail.com</a>
+      <p class="links"><a href="https://github.com/">GitHub</a> <a href="https://www.linkedin.com/">LinkedIn</a></p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Geordy Stive TCHIKAMBOU-ANASTASE </p>
+  </footer>
+
+  <!-- Fenêtre du projet Larick Industries (s'ouvre au clic sur la vignette ou sur « Voir le projet ») -->
+  <dialog class="modale" id="modale-larick" aria-labelledby="titre-larick">
+    <button class="modale-fermer" type="button" data-fermer aria-label="Fermer la fenêtre">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg>
+    </button>
+    <div class="modale-corps">
+      <h2 id="titre-larick">Larick Industries</h2>
+      <ul class="etiquettes">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>SQL</li>
+        <li>JavaScript</li>
+      </ul>
+      <p class="modale-texte">Ce projet porte sur Larick Industries, une plateforme web de réservation de salles événementielles et de matériel professionnel à Paris. Il permet aux utilisateurs de découvrir des espaces (comme L'Atelier Verrière, Le Belvédère ou Le Loft Industriel), de parcourir un catalogue d'équipements (vidéo, sonorisation, mobilier, accessoires), de gérer leur compte et leur facturation, et d'organiser leurs réservations en ligne.</p>
+      <!-- Remplace le # par l'adresse de ton dépôt GitHub -->
+      <a class="btn btn-github" href="#" target="_blank" rel="noopener">Voir le projet sur GitHub</a>
+
+      <figure class="modale-figure">
+        <img src="projet-larick.jpg" alt="Page d'accueil du site Larick Industries : une salle de réception et un formulaire de recherche par lieu, type de besoin et nombre de participants" loading="lazy">
+        <figcaption>La page d'accueil du site</figcaption>
+      </figure>
+      <figure class="modale-figure">
+        <img src="projet-larick-code.jpg" alt="Le code de la page d'accueil dans Visual Studio Code, avec la liste des fichiers du site dans l'explorateur" loading="lazy">
+        <figcaption>Le code du projet dans VS Code</figcaption>
+      </figure>
+    </div>
+  </dialog>
+
+  <script src="script.js" defer></script>
+
+</body>
+</html>
